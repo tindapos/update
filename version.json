@@ -1,7 +1,7 @@
 {
-  "version": "1.0.72",
-  "versionCode": 73,
-  "apkUrl": "https://github.com/tindapos/update/releases/download/v1.0.72/app-release.apk",
-  "releaseNotes": "Applies sales deductions below zero when Allow selling with 0 stock is enabled. Truncated long POS product-card names to two lines with an ellipsis. Fixed Dashboard loading after adding unit-aware COGS calculations. Corrected Dashboard, Analytics, and Inventory profitability to calculate COGS using base-unit quantities for alternate units of measure. Fixed Inventory revenue reports to use the selected business dates and reconcile item revenue with completed transaction totals and discounts. Expanded audit logging for inventory and settings changes, discounts, cash shifts and movements, end-of-day, and successful/failed login and logout events. Normalized legacy audit currency markers to PHP.",
+  "version": "1.0.74",
+  "versionCode": 75,
+  "apkUrl": "https://github.com/tindapos/update/releases/download/v1.0.74/app-release.apk",
+  "releaseNotes": "Added an optional checkbox to set all product stock quantities to 0 when clearing transaction data. Added PIN authorization and typed confirmation before restoring a backup, loading the default database, or emptying the database. Applies sales deductions below zero when Allow selling with 0 stock is enabled. Truncated long POS product-card names to two lines with an ellipsis. Fixed Dashboard loading after adding unit-aware COGS calculations. Corrected Dashboard, Analytics, and Inventory profitability to calculate COGS using base-unit quantities for alternate units of measure. Fixed Inventory revenue reports to use the selected business dates and reconcile item revenue with completed transaction totals and discounts. Expanded audit logging for inventory and settings changes, discounts, cash shifts and movements, end-of-day, and successful/failed login and logout events. Normalized legacy audit currency markers to PHP.",
   "releaseDate": "2026-12-10"
 }
