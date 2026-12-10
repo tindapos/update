@@ -1,7 +1,7 @@
 {
-  "version": "1.0.66",
-  "versionCode": 67,
-  "apkUrl": "https://github.com/tindapos/update/releases/download/v1.0.66/app-release.apk",
-  "releaseNotes": "Adds an in-app User Manual with guidance for app features and troubleshooting.",
-  "releaseDate": "2026-12-07"
+  "version": "1.0.71",
+  "versionCode": 72,
+  "apkUrl": "https://github.com/tindapos/update/releases/download/v1.0.71/app-release.apk",
+  "releaseNotes": "Truncates long POS product-card names to two lines with an ellipsis.",
+  "releaseDate": "2026-12-10"
 }
